@@ -1,0 +1,1 @@
+[![footer](https://akari-doichan.github.io/Arcade-Dancing-System/_images/header.png)](https://akari-doichan.github.io/Arcade-Dancing-System/)
